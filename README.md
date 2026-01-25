@@ -18,7 +18,12 @@ This is a small reactive PCB that glows when it's dark - hangs on your backpack 
 
 ![Picture of kits + trinket](assets/fireflycomposite.png)
 
+
+## Real Estate
+- My apartment
+  it's in downtown toronto and i've wanted to live here since I was a kid but you can have it for free. 
 ## Others!
 
 - Hack Club keycaps!
 - Hack Club NFC Keytags!
+
