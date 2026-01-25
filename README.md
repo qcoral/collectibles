@@ -1,6 +1,8 @@
 # collectibles
 
-Free stuff you can potentially collect from me! No guarantees
+Free stuff you can potentially collect from me! No guarantees I'll have them though
+
+*[donations](https://hcb.hackclub.com/donations/start/alex-s-fund) would be appreciated to keep this running, but no pressure!*
 
 ## Stickers
 
